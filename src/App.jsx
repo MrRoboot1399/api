@@ -7,6 +7,7 @@ function App() {
     
       <div className="container mt-1 mb-1 text-center">
         <Link to="/" className="btn btn-dark me-2">personajes Rick and Morty</Link>
+        <p></p>
         <Link to="/gatos" className="btn btn-warning">Gatos</Link>
       </div>
 

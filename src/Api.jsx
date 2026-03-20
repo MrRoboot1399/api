@@ -8,11 +8,11 @@ function Api() {
     fetch("https://rickandmortyapi.com/api/character") //aqui se llama la api
       .then(res => res.json()) //se hace esto para convertir a formato json
       .then(data => setPersonajes(data.results.slice(0, 20))); // aqui elegimos 20 personajes
-  }, []);
+  }, []);//igual se ejecuta una sola vez cuando se monta el componente
 
   return (
     <Container>
-      <h2 >Personajes Rick and Morty</h2>
+      <h2 >Personajes Rick and Morty</h2> {/*titulo*/}
 
       <Table>
         <thead>
